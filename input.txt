@@ -1,0 +1,5 @@
+﻿There are 25 students in the group.
+This line has no numbers.
+The number is 123.
+The temperature is 18 degrees.
+There are 7 books.
