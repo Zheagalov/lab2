@@ -1,0 +1,5 @@
+﻿There are 25 students.
+The number is 123.
+The temperature is 18 degrees.
+There are 7 books.
+The number is 99.
